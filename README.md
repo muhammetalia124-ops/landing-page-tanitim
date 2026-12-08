@@ -1,6 +1,6 @@
 # Muhammet Ali — Kişisel Portföy
 
-Kaydırdıkça uzaydan Dünya'ya yakınlaşan, 3B ve etkileşimli kişisel portföy / landing page.
+Kaydırdıkça uzaydan Dünya'ya yakınlaşan, 3D ve etkileşimli kişisel portföy / landing page.
 
 **Canlı site:** [landingpage-iota-blond-72.vercel.app](https://landingpage-iota-blond-72.vercel.app/)
 
@@ -8,7 +8,7 @@ Kaydırdıkça uzaydan Dünya'ya yakınlaşan, 3B ve etkileşimli kişisel portf
 
 ## Özellikler
 
-- **3B Dünya:** Sayfa açıldığında uzayda dönen bir Dünya var. Kıtalar, okyanuslar, bulutlar ve atmosfer tarayıcıda gerçek zamanlı çiziliyor.
+- **3D Dünya:** Sayfa açıldığında uzayda dönen bir Dünya var. Kıtalar, okyanuslar, bulutlar ve atmosfer tarayıcıda gerçek zamanlı çiziliyor.
 - **Kaydırmaya bağlı animasyon:** Sayfayı kaydırdıkça kamera Dünya'nın etrafında hareket ediyor ve kutucukların yanından geçiyor.
 - **3 kutucuk:** Hakkımda, Canlı Demo ve GitHub. Üzerine gelince büyüyorlar, tıklayınca kamera Dünya'nın yüzeyine doğru yakınlaşıyor ve ilgili sayfa açılıyor.
 - **Spiral geri dönüş:** "Ana sayfaya dön" veya "Geri dön" butonuna basınca kamera spiral çizerek uzaya geri dönüyor.
